@@ -1,0 +1,61 @@
+-- Create the database
+CREATE DATABASE HRAnalytics;
+GO
+
+-- Select the database
+USE HRAnalytics;
+GO
+
+-- Create the raw separations table
+CREATE TABLE dbo.RawSeparations (
+    -- Agency and separation details
+    AGY NVARCHAR(30),
+    AGYT NVARCHAR(300),
+    AGYSUB NVARCHAR(30),
+    AGYSUBT NVARCHAR(300),
+    SEP NVARCHAR(30),
+    SEPT NVARCHAR(300),
+    EFDATE NVARCHAR(30),
+    -- Employee and job details
+    AGELVLT NVARCHAR(100),
+    EDLVL NVARCHAR(30),
+    EDLVLT NVARCHAR(300),
+    LOS NVARCHAR(50),
+    OCC NVARCHAR(30),
+    OCCT NVARCHAR(300),
+    OCCFAM NVARCHAR(30),
+    OCCFAMT NVARCHAR(300),
+    PAYPLAN NVARCHAR(30),
+    PAYPLANT NVARCHAR(500),
+    STEMAGGT NVARCHAR(200),
+    STEMTYPT NVARCHAR(200),
+    SUPERVIS NVARCHAR(30),
+    SUPERVIST NVARCHAR(300),
+    TOA NVARCHAR(30),
+    TOAT NVARCHAR(300),
+    WORKSCH NVARCHAR(30),
+    WORKSCHT NVARCHAR(300),
+    -- Count, location and salary details
+    [COUNT] NVARCHAR(50),
+    LOC NVARCHAR(50),
+    STATE NVARCHAR(50),
+    STATET NVARCHAR(200),
+    COUNTRY NVARCHAR(50),
+    COUNTRYT NVARCHAR(200),
+    SALARY NVARCHAR(50),
+    GRD NVARCHAR(50)
+);
+GO
+
+-- Create the raw employment table
+CREATE TABLE dbo.RawEmployment (
+    DATECODE NVARCHAR(30),
+    AGY NVARCHAR(30),
+    AGYT NVARCHAR(300),
+    AGYSUB NVARCHAR(30),
+    AGYSUBT NVARCHAR(300),
+    EMPCOUNT NVARCHAR(50),
+    AVGSAL NVARCHAR(50),
+    AVGLOS NVARCHAR(50)
+);
+GO
